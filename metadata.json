@@ -1,0 +1,6 @@
+{
+  "name": "Sobar Jan (সবার জান)",
+  "description": "International social networking and live voice chat platform connecting communities in Bengali and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
